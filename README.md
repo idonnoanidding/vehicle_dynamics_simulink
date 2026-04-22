@@ -2,4 +2,4 @@
 vehicle dynamics with simulink
 
 ## contents
-- [1. 2-dof quartercar car model with simulink]
+- [1. 1-DOF quarter car model with simulink]
